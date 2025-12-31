@@ -1,3 +1,11 @@
+<!--
+ * @Author: 流浪少年 3118600260@qq.com
+ * @Date: 2025-12-30 11:29:10
+ * @LastEditors: 流浪少年 3118600260@qq.com
+ * @LastEditTime: 2025-12-31 13:51:58
+ * @FilePath: \图解白皮书\README.md
+ * @Description: 这是默认设置,请设置`customMade`, 打开koroFileHeader查看配置 进行设置: https://github.com/OBKoro1/koro1FileHeader/wiki/%E9%85%8D%E7%BD%AE
+-->
 # Web3 图解学习路径 (Web3 Graphic Illustrated Learning Path)
 
 欢迎来到 Web3 图解学习系列！这是一个专为初学者设计的循序渐进的学习路径，旨在通过可视化的方式帮助你理解 Web3 核心概念、底层架构以及应用开发。
@@ -46,21 +54,33 @@
     *   **内容简介**: 全面解析 DeFi (Decentralized Finance) 的核心架构模块，如借贷、交易、稳定币等。
     *   **核心知识点**: DeFi 乐高、流动性池、AMM 基础。
 
-8.  **[[08] Uniswap_V3_Engineering_Deep_Dive.pdf](./Uniswap_V3_Engineering_Deep_Dive.pdf)**
+8.  **[[08] Uniswap_V2_Architecture_Deep_Dive.pdf](./Uniswap_V2_Architecture_Deep_Dive.pdf)**
+    *   **内容简介**: Uniswap V2 架构深度剖析，理解 AMM (自动做市商) 的核心机制与实现。
+    *   **核心知识点**: 恒定乘积公式、流动性提供、价格发现机制。
+
+9.  **[[09] Uniswap_v3_Capital_Efficiency_Revolution.pdf](./Uniswap_v3_Capital_Efficiency_Revolution.pdf)**
+    *   **内容简介**: 探索 Uniswap V3 如何通过集中流动性实现资本效率革命。
+    *   **核心知识点**: 集中流动性概念、资本效率提升、V2 vs V3 对比。
+
+10. **[[10] Uniswap_V3_Engineering_Deep_Dive.pdf](./Uniswap_V3_Engineering_Deep_Dive.pdf)**
     *   **内容简介**: 对 DeFi 龙头协议 Uniswap V3 的工程级深度剖析，适合进阶学习复杂合约设计。
-    *   **核心知识点**: 集中流动性、Tick 机制、NFT LP、数学原理。
+    *   **核心知识点**: Tick 机制、NFT LP、数学原理、合约实现细节。
 
 ### 第五阶段：高性能公链与未来 (High Performance & Future)
 了解超越传统 EVM 的新一代架构。
 
-9.  **[[09] Solana_性能新架构解析.pdf](./Solana_性能新架构解析.pdf)**
+11. **[[11] Solana_性能新架构解析.pdf](./Solana_性能新架构解析.pdf)**
     *   **内容简介**: 深入解析高性能公链 Solana 的创新架构，如 POH 和并行执行模型。
     *   **核心知识点**: 历史证明、Sealevel 并行引擎、Gulf Stream。
+
+12. **[[12] Solana_PoH_如何化解拜占庭威胁.pdf](./Solana_PoH_如何化解拜占庭威胁.pdf)**
+    *   **内容简介**: 深入探讨 Solana 的历史证明 (PoH) 机制如何解决分布式系统中的拜占庭将军问题。
+    *   **核心知识点**: 拜占庭容错、PoH 时钟、共识优化。
 
 ---
 
 ## 🚀 如何开始
 
-建议按照标号 **[01]** 到 **[09]** 的顺序依次阅读。前三个文档建立了世界观，中间三个文档提供了方法论，后三个文档则是实战与拓展。
+建议按照标号 **[01]** 到 **[12]** 的顺序依次阅读。前三个文档建立了世界观，中间三个文档提供了方法论，后六个文档则是实战与拓展。
 
 祝学习愉快！
